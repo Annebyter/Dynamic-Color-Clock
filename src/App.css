@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a,
+    #7c3aed,
+    #ec4899
+  );
+
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+
+  font-family: "Segoe UI", sans-serif;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.clock-container {
+  text-align: center;
+}
+
+.clock-title {
+  color: white;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+.clock-card {
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  border-radius: 25px;
+
+  padding: 50px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    0 0 25px rgba(255, 255, 255, 0.1);
+}
+
+.time {
+  color: #ffffff;
+
+  font-size: 4.5rem;
+  font-weight: bold;
+
+  text-shadow:
+    0 0 10px #38bdf8,
+    0 0 20px #38bdf8,
+    0 0 40px #38bdf8;
+}
+
+.date {
+  color: #f8fafc;
+
+  font-size: 1.4rem;
+  margin-top: 20px;
+
+  letter-spacing: 1px;
+}
